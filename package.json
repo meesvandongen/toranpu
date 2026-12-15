@@ -11,7 +11,7 @@
     "fmt:check": "vp fmt --check",
     "docs": "vp run -r docs",
     "test": "vp run -r test",
-    "publish-packages": "pnpm run build && pnpm run lint && pnpm run test && changeset version && changeset publish"
+    "publish-packages": "pnpm run build && pnpm run lint && pnpm run test && changeset publish"
   },
   "repository": {
     "type": "git",
